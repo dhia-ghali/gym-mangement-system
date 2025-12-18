@@ -1,0 +1,6 @@
+1 ballet
+2 vélo
+3 crossfit
+4 box
+5 fitness
+6 cardio

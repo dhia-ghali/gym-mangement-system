@@ -1,0 +1,5 @@
+104 power_fit Ariana 90
+105 alpha_gym Nabeul 70
+106 omega_center Bizerte 85
+107 fit_life Monastir 60
+112 aaaa Tunis 63
